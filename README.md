@@ -197,10 +197,3 @@ Bu proje geliştirilirken ChatGPT ve Claude'dan yardım alınmıştır. Özellik
 konularında domain/sektör bilgisi eksikliği nedeniyle yapay zeka destekli açıklamalar ve öneriler kullanılmıştır. Geriye kalan geliştirmeler kişi tarafından yapılmıştır.
 
 ---
-
-## Teslim Edilen Dosyalar
-
-- `Ikas_Case_study_Mustafa_Murat_Hazneci.ipynb` — Ana analiz notebook'u
-- `dashboard.py` — Streamlit dashboard
-- `user_segments.csv` — Segmentlenmiş kullanıcı listesi
-- `README.md` — Bu dokümantasyon
